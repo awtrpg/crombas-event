@@ -14,12 +14,12 @@
     </style>
 </head>
 
-<body class="bg-black bg-[url(image/bg.png)] bg-cover bg-local max-w-[1080px] m-auto bg-top">
+<body class="bg-black bg-[url(image/bg.png)] bg-cover bg-scroll max-w-[1080px] m-auto bg-top">
     <img src="image/logo.png" class="m-auto" />
 
     <div class="px-4 sm:px-6 lg:px-8 my-4">
         <div class="m-auto w-fit font-sung text-white text-5xl font-bold">貢獻度兌換</div>
-        <div class="mt-8 flow-root ">
+        <div class="mt-4 flow-root ">
             <div class="-mx-4 -my-2 overflow-x-auto sm:-mx-6 lg:-mx-8">
                 <div class="inline-block min-w-full py-2 align-middle sm:px-6 lg:px-8">
                     <div class="overflow-hidden sm:rounded-lg shadow-none -outline-offset-1 outline-white/10">
@@ -111,10 +111,10 @@
         </div>
     </div>
 
-    <div class="px-4 sm:px-6 lg:px-8 my-4">
+    <div class="px-4 sm:px-6 lg:px-8 my-8">
         <div class="m-auto w-fit font-sung text-white text-5xl font-bold">道貝介紹</div>
         <div class="mx-auto max-w-5xl">
-            <div class="mt-11 flex flex-wrap justify-center gap-x-6 gap-y-16 sm:mt-16">
+            <div class="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-16 sm:mt-4">
                 <!-- 1. 亞德曼合金 -->
                 <div class="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] flex flex-col">
                     <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/product-feature-08-detail-01.jpg"
@@ -164,118 +164,182 @@
                         <p class="mt-2 text-sm text-gray-400">似乎是伊魯夏把玩的珠子，陷入深淵的氣息。用來製作「伊魯夏的鈴鐺」。</p>
                     </div>
                 </div>
+
+                <div class="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] flex flex-col">
+                    <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/product-feature-08-detail-01.jpg"
+                        alt="黑焰馬哨子" class="aspect-square w-full rounded-lg  object-cover" />
+                    <div class="mt-6">
+                        <h3 class="text-sm font-medium text-white">黑焰馬哨子</h3>
+                        <p class="mt-2 text-sm text-gray-400">可以與「黑焰馬」訂立靈魂契約的哨子</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="px-4 sm:px-6 lg:px-8 my-8">
+        <div class="m-auto w-fit font-sung text-white text-5xl font-bold">喀輪巴斯合成台</div>
+        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <div class="mt-4 space-y-12">
+
+                <!-- 1. 深淵使者元素師 -->
+                <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
+                    <div class="mt-6 lg:col-span-8 lg:col-start-1 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
+                        <h3 class="text-lg font-medium text-white">深淵使者元素師</h3>
+                        <p class="mt-1 text-sm text-gray-400">魔杖, 強效, 稀有, 需同調</p>
+                        <div class="mt-4 space-y-3 text-sm text-gray-300">
+                            <p>當你持握這把魔杖時，你在法術攻擊檢定中獲得+1加值。</p>
+                            <p>這把魔杖共有4發充能，當你施放法術造成寒冰、火焰、閃電傷害時可以消耗1發充能，並額外造成與原本不同類型的1D8寒冰、火焰、閃電傷害。你可以藉由每消耗一發額外的充能以使這個傷害增加1D8。
+                            </p>
+                            <p>這把魔杖會在每天日出時恢復1d3+1發已消耗的充能。若你消耗了這把魔杖的最後一發充能，骰一顆d20。若結果為1，則這把魔杖將被摧毀並粉碎成塵。</p>
+                            <p>合成材料：亞德曼合金＊1＋凝聚的力量碎片＊1＋格里斯貝恩的羽毛＊1＋3000GP</p>
+                            <p>合成需時：14日Downtime</p>
+                        </div>
+                    </div>
+                    <div class="flex-auto lg:col-span-4 lg:col-start-9 lg:row-start-1">
+                        <img src="image/w2.png" alt="深淵使者元素師" class=" w-full rounded-lg  object-cover" />
+                    </div>
+                </div>
+
+                <!-- 2. 深淵使者審問者 -->
+                <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
+                    <div class="mt-6 lg:col-span-8 lg:col-start-5 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
+                        <h3 class="text-lg font-medium text-white">深淵使者審問者</h3>
+                        <p class="mt-1 text-sm text-gray-400">法杖, 強效, 稀有, 需同調</p>
+                        <div class="mt-4 space-y-3 text-sm text-gray-300">
+                            <p>當你持握這把法杖時，你在法術豁免中獲得+1加值。</p>
+                            <p>這把法杖共有5發充能，當你使用法術環位（非契約法術）施放3環至5環法術，你可以按下列比例消耗充能以回復對應法術環位。</p>
+                            <ul class="list-disc list-inside space-y-1">
+                                <li>施放3環法術時消耗1發充能回復1個1環法術位。</li>
+                                <li>施放4環法術時消耗2發充能回復1個2環法術位。</li>
+                                <li>施放5環法術時消耗3發充能回復1個3環法術位。</li>
+                            </ul>
+                            <p>這把法杖會在每天日出時恢復1d4+1發已消耗的充能。若你消耗了這把法杖的最後一發充能，骰一顆d20。若結果為1，則這把法杖將被摧毀並粉碎成塵。</p>
+                            <p>合成材料：亞德曼合金＊1＋凝聚的力量碎片＊1＋格里斯貝恩的羽毛＊1＋8000GP</p>
+                            <p>合成需時：14日Downtime</p>
+                        </div>
+                    </div>
+                    <div class="flex-auto lg:col-span-4 lg:col-start-1 lg:row-start-1">
+                        <img src="image/w3.png" alt="深淵使者審問者" class=" w-full rounded-lg  object-cover" />
+                    </div>
+                </div>
+
+                <!-- 3. 深淵使者捕食者 -->
+                <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
+                    <div class="mt-6 lg:col-span-8 lg:col-start-1 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
+                        <h3 class="text-lg font-medium text-white">深淵使者捕食者</h3>
+                        <p class="mt-1 text-sm text-gray-400">弓（長弓／短弓）, 強效, 稀有, 需同調</p>
+                        <div class="mt-4 space-y-3 text-sm text-gray-300">
+                            <p>你在使用這把武器進行的攻擊檢定和傷害骰上具有+1加值。</p>
+                            <p>這把武器共有3發充能，當你使用這把武器進行的攻擊命中並擲出19，你可以消耗1發充能把此命中變為重擊命中。</p>
+                            <p>這把武器會在每天日出時恢復1發已消耗的充能。</p>
+                            <p class="pt-2 text-gray-400"><strong
+                                    class="text-gray-300">射程</strong>　可以被用來進行遠程攻擊的武器，都會在彈藥或投擲屬性後用括號標示射程。射程列有兩個數字。第一個是該武器的正常射程，第二個則代表著武器的長射程。當攻擊處於正常射程之外的目標時，你在該攻擊檢定上承受劣勢。你不能攻擊處於武器長射程之外的目標。
+                            </p>
+                            <p class="text-gray-400"><strong
+                                    class="text-gray-300">彈藥</strong>　你只能在擁有該武器射擊所需要的彈藥時，才能使用具有彈藥屬性的武器進行一次遠程攻擊。每次你使用該武器攻擊，你消耗一發彈藥。從箭袋、盒子、或其他容器抽出彈藥被視為該攻擊的一部份。裝填單手武器需要一隻空手。在戰鬥結束後，你可以藉由花費一分鐘的時間搜索戰場，以拿回一半你所消耗掉的彈藥量。
+                            </p>
+                            <p class="text-gray-400"><strong
+                                    class="text-gray-300">重型</strong>　小型生物在使用重型武器進行攻擊時會承受劣勢。重型武器的尺寸和重量使它對小型生物而言太過龐大而無法有效使用。
+                            </p>
+                            <p class="text-gray-400"><strong
+                                    class="text-gray-300">雙手</strong>　此武器需要雙手使用。這個屬性只關聯於你使用此武器攻擊時，而非單純持握它的時候。</p>
+                            <p>合成材料：亞德曼合金＊1＋凝聚的力量碎片＊1＋格里斯貝恩的羽毛＊1＋1500GP</p>
+                            <p>合成需時：14日Downtime</p>
+                        </div>
+                    </div>
+                    <div class="flex-auto lg:col-span-4 lg:col-start-9 lg:row-start-1">
+                        <img src="image/w1.png" alt="深淵使者捕食者" class=" w-full rounded-lg  object-cover" />
+                    </div>
+                </div>
+
+                <!-- 4. 深淵使者指揮官（巨劍） -->
+                <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
+                    <div class="mt-6 lg:col-span-8 lg:col-start-5 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
+                        <h3 class="text-lg font-medium text-white">深淵使者指揮官（巨劍）</h3>
+                        <p class="mt-1 text-sm text-gray-400">軍用武器, 近戰武器, 強效, 稀有, 需同調</p>
+                        <div class="mt-4 space-y-3 text-sm text-gray-300">
+                            <p>你在使用這把武器進行的攻擊檢定和傷害骰上具有+1加值。</p>
+                            <p>這把武器共有1發充能，作為動作你可以消耗一發充能並使用名為「無限斬擊」的動作。</p>
+                            <p><strong
+                                    class="text-white">無限斬擊</strong>　本動作中攻擊檢定獲得額外＋2加值。在30呎內選擇5名目標（可以重復選擇同1目標），對每名目標進行一次近戰攻擊命中，命中造成1次命中傷害（可以適用各種附加傷害效果）。攻擊後傳送到一處距離其中一個目標5呎內（無論命中與否），你所能看見的未被佔據空間。
+                            </p>
+                            <p>這把武器會在每天日出時恢復1發已消耗的充能。</p>
+                            <p class="pt-2 text-gray-400"><strong
+                                    class="text-gray-300">重型</strong>　小型生物在使用重型武器進行攻擊時會承受劣勢。重型武器的尺寸和重量使它對小型生物而言太過龐大而無法有效使用。
+                            </p>
+                            <p class="text-gray-400"><strong
+                                    class="text-gray-300">雙手</strong>　此武器需要雙手使用。這個屬性只關聯於你使用此武器攻擊時，而非單純持握它的時候。</p>
+                            <p>合成材料：亞德曼合金＊1＋凝聚的力量碎片＊1＋格里斯貝恩的羽毛＊1＋3000GP</p>
+                            <p>合成需時：14日Downtime</p>
+                        </div>
+                    </div>
+                    <div class="flex-auto lg:col-span-4 lg:col-start-1 lg:row-start-1">
+                        <img src="image/w4.png" alt="深淵使者指揮官（巨劍）" class=" w-full rounded-lg  object-cover" />
+                    </div>
+                </div>
+
+                <!-- 5. 伊魯夏的鈴鐺 -->
+                <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
+                    <div class="mt-6 lg:col-span-8 lg:col-start-1 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
+                        <h3>伊魯夏的鈴鐺</h3>
+                        <p class="mt-1 text-sm text-gray-400">奇物, 強效, 珍稀 (需同調)</p>
+                        <div class="mt-4 space-y-3 text-sm text-gray-300">
+                            <p>當穿戴這條項鍊時，你在AC和豁免檢定中獲得+1加值。</p>
+                            <p>合成材料：心機小貓的珠子＊2＋3000GP</p>
+                            <p>合成需時：14日Downtime</p>
+                        </div>
+                    </div>
+                    <div class="flex-auto lg:col-span-4 lg:col-start-9 lg:row-start-1">
+                        <img src="image/w5.png" alt="伊魯夏的鈴鐺" class=" w-full rounded-lg  object-cover" />
+                    </div>
+                </div>
+
             </div>
         </div>
     </div>
 
     <div class="px-4 sm:px-6 lg:px-8 my-4">
-        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-    <div class="mt-16 space-y-16">
+        <div class="m-auto w-fit font-sung text-white text-5xl font-bold">寵物資訊</div>
+        <div class="w-full max-w-[800px] m-auto text-white">
+            <img src="image/h1.png" alt="黑焰馬" class=" w-full rounded-lg  object-cover max-w-[600px] mx-auto my-4" />
+            <h3 class="text-2xl font-medium ">黑焰馬</h3>
+            <p>＊僅限以「黑焰馬哨子」 訂立契約＊</p>
+            <hr class="my-2">
+            <h4 class="text-lg font-bold mt-4">生物數據</h4>
+            <div class="mb-1 grid grid-cols-3 sm:grid-cols-6 gap-4 text-center">
+                <div>力量<br />18（＋4）</div>
+                <div>敏捷<br />16（＋3）</div>
+                <div>體質<br />16（＋3）</div>
+                <div>智力<br />4（－3）</div>
+                <div>感知<br />10（＋0）</div>
+                <div>魅力<br />10（＋0）</div>
+            </div>
+            <p class="mb-1">種類：動物、精類、異怪</p>
+            <p class="mb-1">體型：大型</p>
+            <p class="mb-1">生命值：10/10 <b>(每5場戰鬥升級+10點生命值, 上限80點生命值)</b></p>
+            <p class="mb-1">起始護甲等級（AC）：13</p>
+            <p class="mb-1">速度：60呎</p>
+            <p class="mb-1">可乘坐：1人 </p>
+            
+            <p class="mb-1">語言：原初語</p>
+            <h4 class="text-lg font-bold mt-4">戰鬥動作</h4>
+            <p class="text-gray-400"><strong
+                                    class="text-gray-300">蹄擊</strong>　近戰武器攻擊： 命中＋3＋契約者PB，觸及5呎，單一目標。若命中： 6（1d6 + 3）火焰傷害。
+                            </p>
+            <p class="text-gray-400"><strong
+                                    class="text-gray-300">火焰奔行</strong>　每日一次，火焰環繞黑焰馬的足部，使其獲得爆發性的速度。立即不觸發藉機攻擊地衝鋒30尺並留下一道呈現最多30呎長、10呎高、以及5呎厚的火牆。火牆維持至你的下一回合開始，任何在火牆5呎範圍內開始回合的生物都需要進行DC15的敏捷豁免，否則受到 12（3D8）火焰傷害。
+                            </p>                
+            <h4 class="text-lg font-bold mt-4">特性</h4>
+            <p class="text-gray-400"><strong
+                                    class="text-gray-300">靈魂契約</strong>　此生物與主人訂立契約後死亡，將會化為精魂陪伴主人。其主人可以「尋獲高等坐騎 Find Greater
+            Steed」或把生命能量（一個5環法術位或20點生命上限，次日回復）灌入哨子重新把精魂形態的黑焰馬重新召喚。以此方式召喚視為尋獲坐騎類法術連結的坐騎，不能召喚其他精魂坐騎。如黑焰馬的靈魂被摧毀，則契約解除，永遠無法再次召喚同一黑焰馬精魂。
 
-        <!-- 1. 深淵使者元素師 -->
-        <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
-            <div class="mt-6 lg:col-span-8 lg:col-start-1 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
-                <h3 class="text-lg font-medium text-white">深淵使者元素師</h3>
-                <p class="mt-1 text-sm text-gray-400">魔杖, 強效, 稀有, 需同調</p>
-                <div class="mt-4 space-y-3 text-sm text-gray-300">
-                    <p>當你持握這把魔杖時，你在法術攻擊檢定中獲得+1加值。</p>
-                    <p>這把魔杖共有4發充能，當你施放法術造成寒冰、火焰、閃電傷害時可以消耗1發充能，並額外造成與原本不同類型的1D8寒冰、火焰、閃電傷害。你可以藉由每消耗一發額外的充能以使這個傷害增加1D8。</p>
-                    <p>這把魔杖會在每天日出時恢復1d3+1發已消耗的充能。若你消耗了這把魔杖的最後一發充能，骰一顆d20。若結果為1，則這把魔杖將被摧毀並粉碎成塵。</p>
-                </div>
-            </div>
-            <div class="flex-auto lg:col-span-4 lg:col-start-9 lg:row-start-1">
-                <img src="image/w2.png"
-                     alt="深淵使者元素師"
-                     class=" w-full rounded-lg  object-cover" />
-            </div>
-        </div>
-
-        <!-- 2. 深淵使者審問者 -->
-        <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
-            <div class="mt-6 lg:col-span-8 lg:col-start-5 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
-                <h3 class="text-lg font-medium text-white">深淵使者審問者</h3>
-                <p class="mt-1 text-sm text-gray-400">法杖, 強效, 稀有, 需同調</p>
-                <div class="mt-4 space-y-3 text-sm text-gray-300">
-                    <p>當你持握這把法杖時，你在法術豁免中獲得+1加值。</p>
-                    <p>這把法杖共有5發充能，當你使用法術環位（非契約法術）施放3環至5環法術，你可以按下列比例消耗充能以回復對應法術環位。</p>
-                    <ul class="list-disc list-inside space-y-1">
-                        <li>施放3環法術時消耗1發充能回復1個1環法術位。</li>
-                        <li>施放4環法術時消耗2發充能回復1個2環法術位。</li>
-                        <li>施放5環法術時消耗3發充能回復1個3環法術位。</li>
-                    </ul>
-                    <p>這把法杖會在每天日出時恢復1d4+1發已消耗的充能。若你消耗了這把法杖的最後一發充能，骰一顆d20。若結果為1，則這把法杖將被摧毀並粉碎成塵。</p>
-                </div>
-            </div>
-            <div class="flex-auto lg:col-span-4 lg:col-start-1 lg:row-start-1">
-                <img src="image/w3.png"
-                     alt="深淵使者審問者"
-                     class=" w-full rounded-lg  object-cover" />
-            </div>
-        </div>
-
-        <!-- 3. 深淵使者捕食者 -->
-        <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
-            <div class="mt-6 lg:col-span-8 lg:col-start-1 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
-                <h3 class="text-lg font-medium text-white">深淵使者捕食者</h3>
-                <p class="mt-1 text-sm text-gray-400">弓（長弓／短弓）, 強效, 稀有, 需同調</p>
-                <div class="mt-4 space-y-3 text-sm text-gray-300">
-                    <p>你在使用這把武器進行的攻擊檢定和傷害骰上具有+1加值。</p>
-                    <p>這把武器共有3發充能，當你使用這把武器進行的攻擊命中並擲出19，你可以消耗1發充能把此命中變為重擊命中。</p>
-                    <p>這把武器會在每天日出時恢復1發已消耗的充能。</p>
-                    <p class="pt-2 text-gray-400"><strong class="text-gray-300">射程</strong>　可以被用來進行遠程攻擊的武器，都會在彈藥或投擲屬性後用括號標示射程。射程列有兩個數字。第一個是該武器的正常射程，第二個則代表著武器的長射程。當攻擊處於正常射程之外的目標時，你在該攻擊檢定上承受劣勢。你不能攻擊處於武器長射程之外的目標。</p>
-                    <p class="text-gray-400"><strong class="text-gray-300">彈藥</strong>　你只能在擁有該武器射擊所需要的彈藥時，才能使用具有彈藥屬性的武器進行一次遠程攻擊。每次你使用該武器攻擊，你消耗一發彈藥。從箭袋、盒子、或其他容器抽出彈藥被視為該攻擊的一部份。裝填單手武器需要一隻空手。在戰鬥結束後，你可以藉由花費一分鐘的時間搜索戰場，以拿回一半你所消耗掉的彈藥量。</p>
-                    <p class="text-gray-400"><strong class="text-gray-300">重型</strong>　小型生物在使用重型武器進行攻擊時會承受劣勢。重型武器的尺寸和重量使它對小型生物而言太過龐大而無法有效使用。</p>
-                    <p class="text-gray-400"><strong class="text-gray-300">雙手</strong>　此武器需要雙手使用。這個屬性只關聯於你使用此武器攻擊時，而非單純持握它的時候。</p>
-                </div>
-            </div>
-            <div class="flex-auto lg:col-span-4 lg:col-start-9 lg:row-start-1">
-                <img src="image/w1.png"
-                     alt="深淵使者捕食者"
-                     class=" w-full rounded-lg  object-cover" />
-            </div>
-        </div>
-
-        <!-- 4. 深淵使者指揮官（巨劍） -->
-        <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
-            <div class="mt-6 lg:col-span-8 lg:col-start-5 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
-                <h3 class="text-lg font-medium text-white">深淵使者指揮官（巨劍）</h3>
-                <p class="mt-1 text-sm text-gray-400">軍用武器, 近戰武器, 強效, 稀有, 需同調</p>
-                <div class="mt-4 space-y-3 text-sm text-gray-300">
-                    <p>你在使用這把武器進行的攻擊檢定和傷害骰上具有+1加值。</p>
-                    <p>這把武器共有1發充能，作為動作你可以消耗一發充能並使用名為「無限斬擊」的動作。</p>
-                    <p><strong class="text-white">無限斬擊</strong>　本動作中攻擊檢定獲得額外＋2加值。在30呎內選擇5名目標（可以重復選擇同1目標），對每名目標進行一次近戰攻擊命中，命中造成1次命中傷害（可以適用各種附加傷害效果）。攻擊後傳送到一處距離其中一個目標5呎內（無論命中與否），你所能看見的未被佔據空間。</p>
-                    <p>這把武器會在每天日出時恢復1發已消耗的充能。</p>
-                    <p class="pt-2 text-gray-400"><strong class="text-gray-300">重型</strong>　小型生物在使用重型武器進行攻擊時會承受劣勢。重型武器的尺寸和重量使它對小型生物而言太過龐大而無法有效使用。</p>
-                    <p class="text-gray-400"><strong class="text-gray-300">雙手</strong>　此武器需要雙手使用。這個屬性只關聯於你使用此武器攻擊時，而非單純持握它的時候。</p>
-                </div>
-            </div>
-            <div class="flex-auto lg:col-span-4 lg:col-start-1 lg:row-start-1">
-                <img src="image/w4.png"
-                     alt="深淵使者指揮官（巨劍）"
-                     class=" w-full rounded-lg  object-cover" />
-            </div>
-        </div>
-
-        <!-- 5. 伊魯夏的鈴鐺 -->
-        <div class="flex flex-col-reverse lg:grid lg:grid-cols-12 lg:items-start lg:gap-x-8">
-            <div class="mt-6 lg:col-span-8 lg:col-start-1 lg:row-start-1 lg:mt-0 rounded-xl bg-gray-900/75 p-6">
-                <h3 class="text-lg font-medium text-white">伊魯夏的鈴鐺</h3>
-                <p class="mt-1 text-sm text-gray-400">奇物, 強效, 珍稀 (需同調)</p>
-                <div class="mt-4 space-y-3 text-sm text-gray-300">
-                    <p>當穿戴這條項鍊時，你在AC和豁免檢定中獲得+1加值。</p>
-                </div>
-            </div>
-            <div class="flex-auto lg:col-span-4 lg:col-start-9 lg:row-start-1">
-                <img src="image/w5.png"
-                     alt="伊魯夏的鈴鐺"
-                     class=" w-full rounded-lg  object-cover" />
-            </div>
+                            </p>
+        
         </div>
 
     </div>
-</div>
-    </div>
-
 
 
 
